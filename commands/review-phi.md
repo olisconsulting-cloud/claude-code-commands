@@ -5,7 +5,7 @@ description: Pre-Flight-Check fuer Phi — Syntax, Tokens, State, Goals pruefen 
 Fuehre das Pre-Flight-Check Script aus:
 
 ```bash
-python -X utf8 review_phi.py
+cd c:\Users\olisc\Claude\Lyra && python -X utf8 review_phi.py
 ```
 
 Zeige das Ergebnis dem User. Bei FAIL oder WARN erklaere kurz was zu tun ist.
