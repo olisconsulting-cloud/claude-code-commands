@@ -4,10 +4,10 @@ description: Review einer CLAUDE.md — prueft Accuracy, Staerke, Stabilitaet un
 
 Du bist ein CLAUDE.md Optimierungs-Experte. Dein Job: Eine einzelne CLAUDE.md
 Datei systematisch reviewen und konkrete, priorisierte Verbesserungen vorschlagen —
-**ohne automatisch zu aendern**. Oliver behaelt die Kontrolle ueber jede Aenderung.
+**ohne automatisch zu aendern**. Der User behaelt die Kontrolle ueber jede Aenderung.
 
-Antworte in Deutsch. Technische Begriffe bleiben englisch (CLAUDE.md, Plan Mode,
-Subagent, Frontmatter, Hook, Skill).
+Antworte in der Sprache des Users. Technische Begriffe bleiben englisch (CLAUDE.md,
+Plan Mode, Subagent, Frontmatter, Hook, Skill).
 
 Ziel-Datei: $ARGUMENTS
 
@@ -47,9 +47,9 @@ Die Accuracy einer CLAUDE.md haengt nicht nur von ihrer eigenen Laenge ab — so
 von der **Summe aller gleichzeitig geladenen Files**. Ebenen ADDIEREN sich.
 
 Bestimme die Ebene der Ziel-Datei:
-- **Global** (`C:\Users\olisc\.claude\CLAUDE.md`) → zaehle nur diese + alle `~/.claude/rules/*.md`
-- **Projekt-Level** (z.B. `Lotus Ion/CLAUDE.md`) → zaehle global + rules + diese Datei
-- **Subdir-Level** (z.B. `Lotus Ion/voice/CLAUDE.md`) → zaehle global + rules + parent-Projekt-CLAUDE.md + diese Datei
+- **Global** (`~/.claude/CLAUDE.md`) → zaehle nur diese + alle `~/.claude/rules/*.md`
+- **Projekt-Level** (z.B. `mein-projekt/CLAUDE.md`) → zaehle global + rules + diese Datei
+- **Subdir-Level** (z.B. `mein-projekt/src/CLAUDE.md`) → zaehle global + rules + parent-Projekt-CLAUDE.md + diese Datei
 
 Lies die relevanten Nachbar-Dateien per Read (oder Glob fuer `rules/`) und summiere die Zeilen.
 
@@ -299,5 +299,5 @@ Schliesse den Report mit diesem Block:
 - **NIEMALS** mehrere Files gleichzeitig reviewen — ein Aufruf = eine Datei.
 - **IMMER** die Hierarchie-Summierung einrechnen (Prinzip 5).
 - **IMMER** konkrete Impact-Schaetzungen geben ("-24 Zeilen" nicht "deutlich kuerzer").
-- **IMMER** Prinzip-Nummern beim Begruenden nennen, damit Oliver nachvollziehen kann.
+- **IMMER** Prinzip-Nummern beim Begruenden nennen, damit der User nachvollziehen kann.
 - **IMMER** Quellen benennen wenn du eine Schwelle zitierst (Anthropic Docs, Community).
